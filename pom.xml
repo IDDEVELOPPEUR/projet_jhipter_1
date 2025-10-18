@@ -377,6 +377,8 @@
                     <artifactId>maven-checkstyle-plugin</artifactId>
                     <version>${maven-checkstyle-plugin.version}</version>
                     <dependencies>
+<!--                      dépendance à installer ou mise à jour -->
+
                         <dependency>
                             <groupId>com.puppycrawl.tools</groupId>
                             <artifactId>checkstyle</artifactId>
@@ -795,6 +797,9 @@
                             <artifactId>liquibase-core</artifactId>
                             <version>${liquibase.version}</version>
                         </dependency>
+                        <!--   une des dependances mal placees mais aussi
+                                     doit etre mise a jour pour que le projet puisse fonctionné
+                                     -->
                         <dependency>
                             <groupId>org.liquibase.ext</groupId>
                             <artifactId>liquibase-hibernate6</artifactId>
